@@ -1,5 +1,11 @@
 # drum-kit
 
+> **Archived.** drum-kit now lives on as `awb drum-kit` in
+> [audio-workbench](https://github.com/mdbtq/audio-workbench), with its full
+> history and its release tags prefixed with the tool name (`drum-kit-v…`). See
+> [docs/drum-kit.md](https://github.com/mdbtq/audio-workbench/blob/main/docs/drum-kit.md).
+> Uninstall this tool before installing audio-workbench: both install `drum-kit`.
+
 Extracts the drums from a track as cleanly as possible, splits them per drum
 (kick, snare, toms, hihat, ride, crash) and writes the best one-shots of each
 drum: the cleanest, fullest hits, chosen so they differ from each other. It
